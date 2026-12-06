@@ -5525,3 +5525,6 @@
 {"Date & Time": "2026-12-06T07:30:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Tsukuba Maru", "Vessel type": "Bulk Carrier", "Agent": "ISS", "From": "Kooragang 5 (K5)", "To": "Kimitsu", "In port": "Yes"}
 {"Date & Time": "2026-12-06T09:00:00+11:00", "Expected": "N/A", "ARR / DEP": "Arrival", "Vessel": "Hagen Oldendorff", "Vessel type": "Bulk Carrier", "Agent": "ISS", "From": "Jiangyin", "To": "Kooragang 5 (K5)", "In port": "No"}
 {"Date & Time": "2026-12-06T10:00:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Ultra VIrtue", "Vessel type": "Bulk Carrier", "Agent": "GAC", "From": "Dyke 4 (D4)", "To": "Tsukumi", "In port": "Yes"}
+{"Date & Time": "2026-12-06T11:00:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Shoyo", "Vessel type": "Bulk Carrier", "Agent": "NYK", "From": "Kooragang 7 (K7)", "To": "Matsuura, Nagasaki", "In port": "Yes"}
+{"Date & Time": "2026-12-06T12:30:00+11:00", "Expected": "N/A", "ARR / DEP": "Arrival", "Vessel": "Doric Flame", "Vessel type": "Bulk Carrier", "Agent": "BLA", "From": "Unknown", "To": "Dyke 4 (D4)", "In port": "No"}
+{"Date & Time": "2026-12-06T13:45:00+11:00", "Expected": "N/A", "ARR / DEP": "Arrival", "Vessel": "Dream Clover", "Vessel type": "Bulk Carrier", "Agent": "NYK", "From": "Chiba", "To": "Kooragang 7 (K7)", "In port": "No"}
