@@ -5528,3 +5528,4 @@
 {"Date & Time": "2026-12-06T11:00:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Shoyo", "Vessel type": "Bulk Carrier", "Agent": "NYK", "From": "Kooragang 7 (K7)", "To": "Matsuura, Nagasaki", "In port": "Yes"}
 {"Date & Time": "2026-12-06T12:30:00+11:00", "Expected": "N/A", "ARR / DEP": "Arrival", "Vessel": "Doric Flame", "Vessel type": "Bulk Carrier", "Agent": "BLA", "From": "Unknown", "To": "Dyke 4 (D4)", "In port": "No"}
 {"Date & Time": "2026-12-06T13:45:00+11:00", "Expected": "N/A", "ARR / DEP": "Arrival", "Vessel": "Dream Clover", "Vessel type": "Bulk Carrier", "Agent": "NYK", "From": "Chiba", "To": "Kooragang 7 (K7)", "In port": "No"}
+{"Date & Time": "2026-12-06T22:45:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Sunshine Pride", "Vessel type": "Bulk Carrier", "Agent": "NYK", "From": "Kooragang 4 (K4)", "To": "Onahama", "In port": "Yes"}
