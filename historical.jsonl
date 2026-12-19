@@ -5723,3 +5723,6 @@
 {"Date & Time": "2026-12-19T21:00:00+11:00", "Expected": "N/A", "ARR / DEP": "Arrival", "Vessel": "Josco Guizhou", "Vessel type": "Bulk Carrier", "Agent": "BLA", "From": "Unknown", "To": "Dyke 4 (D4)", "In port": "No"}
 {"Date & Time": "2026-12-19T22:00:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Corona Wisdom", "Vessel type": "Bulk Carrier", "Agent": "MON", "From": "Kooragang 6 (K6)", "To": "Japan - Unknown", "In port": "Yes"}
 {"Date & Time": "2026-12-19T23:30:00+11:00", "Expected": "N/A", "ARR / DEP": "Arrival", "Vessel": "Glbs Angel", "Vessel type": "Bulk Carrier", "Agent": "WSA", "From": "Hong Kong", "To": "Kooragang 6 (K6)", "In port": "No"}
+{"Date & Time": "2026-12-20T01:00:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Bright Wind", "Vessel type": "Bulk Carrier", "Agent": "SGM", "From": "Kooragang 10 (K10)", "To": "Japan - Unknown", "In port": "Yes"}
+{"Date & Time": "2026-12-20T02:30:00+11:00", "Expected": "N/A", "ARR / DEP": "Arrival", "Vessel": "Nord Astralis", "Vessel type": "Bulk Carrier", "Agent": "MON", "From": "Japan - Unknown", "To": "Kooragang 10 (K10)", "In port": "No"}
+{"Date & Time": "2026-12-20T04:00:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Capri Island", "Vessel type": "Bulk Carrier", "Agent": "MON", "From": "Dyke 2 (D2)", "To": "Singapore", "In port": "Yes"}
