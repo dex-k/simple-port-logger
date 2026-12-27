@@ -5817,3 +5817,5 @@
 {"Date & Time": "2026-12-27T18:30:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Aal Kembla", "Vessel type": "Heavy Load Carrier", "Agent": "CLK", "From": "East Basin 2 (E2)", "To": "Melbourne", "In port": "Yes"}
 {"Date & Time": "2026-12-28T00:30:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Golden Chie", "Vessel type": "Chemical/Products Tanker", "Agent": "ISS", "From": "Kooragang 2 (K2)", "To": "Mourilyan", "In port": "Yes"}
 {"Date & Time": "2026-12-28T03:00:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Bbg Bright", "Vessel type": "Bulk Carrier", "Agent": "MON", "From": "Kooragang 5 (K5)", "To": "Singapore", "In port": "Yes"}
+{"Date & Time": "2026-12-28T04:00:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Shigaraki", "Vessel type": "Bulk Carrier", "Agent": "ISS", "From": "Kooragang 4 (K4)", "To": "Japan - Unknown", "In port": "Yes"}
+{"Date & Time": "2026-12-28T06:00:00+11:00", "Expected": "N/A", "ARR / DEP": "Arrival", "Vessel": "Corona Queen", "Vessel type": "Bulk Carrier", "Agent": "MON", "From": "Misumi, Shimane", "To": "Kooragang 4 (K4)", "In port": "No"}
