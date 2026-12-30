@@ -5856,3 +5856,5 @@
 {"Date & Time": "2026-12-30T06:30:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Velos Onyx", "Vessel type": "Bulk Carrier", "Agent": "ISS", "From": "Kooragang 4 (K4)", "To": "Hitachinaka", "In port": "Yes"}
 {"Date & Time": "2026-12-30T08:00:00+11:00", "Expected": "N/A", "ARR / DEP": "Arrival", "Vessel": "Velos Libra", "Vessel type": "Bulk Carrier", "Agent": "ISS", "From": "Bahudopi", "To": "Kooragang 4 (K4)", "In port": "No"}
 {"Date & Time": "2026-12-30T09:00:00+11:00", "Expected": "N/A", "ARR / DEP": "Arrival", "Vessel": "Nsu Quest", "Vessel type": "Bulk Carrier", "Agent": "ISS", "From": "Nagoya, Aichi", "To": "Kooragang 7 (K7)", "In port": "No"}
+{"Date & Time": "2026-12-30T10:30:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Agios Sostis", "Vessel type": "Bulk Carrier", "Agent": "LBH", "From": "Kooragang 8 (K8)", "To": "Korea, South - Unknown", "In port": "Yes"}
+{"Date & Time": "2026-12-30T12:00:00+11:00", "Expected": "N/A", "ARR / DEP": "Arrival", "Vessel": "Amemptos", "Vessel type": "Bulk Carrier", "Agent": "SGM", "From": "Bahudopi", "To": "Kooragang 8 (K8)", "In port": "No"}
