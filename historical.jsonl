@@ -5895,3 +5895,5 @@
 {"Date & Time": "2027-01-01T20:45:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Arethousa", "Vessel type": "Bulk Carrier", "Agent": "MON", "From": "Dyke 5 (D5)", "To": "China, People's Republic Of - Unknown", "In port": "Yes"}
 {"Date & Time": "2027-01-01T21:45:00+11:00", "Expected": "N/A", "ARR / DEP": "Arrival", "Vessel": "Guo Yuan 20", "Vessel type": "Bulk Carrier", "Agent": "WSA", "From": "Japan - Unknown", "To": "Dyke 5 (D5)", "In port": "No"}
 {"Date & Time": "2027-01-01T22:45:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Prolin", "Vessel type": "Bulk Carrier", "Agent": "NYK", "From": "Kooragang 5 (K5)", "To": "Tachibana", "In port": "Yes"}
+{"Date & Time": "2027-01-02T01:15:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Rebekah", "Vessel type": "Bulk Carrier", "Agent": "GAC", "From": "Kooragang 10 (K10)", "To": "Maizuru", "In port": "Yes"}
+{"Date & Time": "2027-01-02T06:30:00+11:00", "Expected": "N/A", "ARR / DEP": "Departure", "Vessel": "Hsl Vegas", "Vessel type": "Bulk Carrier", "Agent": "GAC", "From": "Kooragang 4 (K4)", "To": "Chiba", "In port": "Yes"}
